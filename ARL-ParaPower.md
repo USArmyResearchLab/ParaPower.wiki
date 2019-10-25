@@ -1,4 +1,4 @@
-![ARL Logo](https://github.com/USArmyResearchLab/ParaPower/raw/_develop/ARL_ParaPower/CCDC_RGB_Positive_RLB.lg.png)This program is designed to facilitate the design of power electronic modules through the use of low fidelity stress and thermal modeling tools.
+This program is designed to facilitate the design of power electronic modules through the use of low fidelity stress and thermal modeling tools.
 
 This software was initially conceived and written by the US Army Research Laboratory.  It is being released under the Apache 2.0 license. Due to multiple authorship various portions of this software may be covered by different distribution licenses.  Sections of this code that fall under a different distribution license will be marked as such within the relevant files.
 
