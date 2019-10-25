@@ -66,3 +66,4 @@
         </tr>
     </tbody>
 </table>
+After any feature or release candidate is merged into _develop, _develop should then be merged into _developInternal to ensure that _internalDevelop remains synchronized with _develop.
