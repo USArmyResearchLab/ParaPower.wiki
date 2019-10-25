@@ -6,7 +6,7 @@ Please include a reference to this software (ARL ParaPower) in any documented re
 
 Documentation for the software is contained in the "GUI Documentation" directory.
 
-If you're interested in contributing, our defined workflow is [here.](https://github.com/USArmyResearchLab/ParaPower/wiki/ARL-ParaPower-Workflow)here
+If you're interested in contributing, our defined workflow is [here.](https:/ARL-ParaPower-Workflow)
 
 This software has had many contributors including (alphabetical)
 	Morris Berman (US Army Research Laboratory)
